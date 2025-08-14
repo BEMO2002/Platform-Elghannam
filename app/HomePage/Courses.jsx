@@ -113,19 +113,6 @@ const CourseCard = ({ course }) => {
 
         {/* Overlay Text */}
         <div className="absolute inset-0 bg-gradient-to-b from-transparent to-black/50">
-          {/* Top Left Banner */}
-          <div className="absolute top-3 left-3">
-            <span className="bg-orange-500 text-white px-3 py-1 rounded-full text-xs font-bold">
-              {course.name}
-            </span>
-          </div>
-
-          {/* Center Title */}
-          <div className="absolute inset-0 flex items-center justify-center">
-            <h2 className="text-white text-2xl font-bold text-center">
-              {course.name}
-            </h2>
-          </div>
         </div>
       </div>
 
